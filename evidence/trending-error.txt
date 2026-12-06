@@ -1,0 +1,4 @@
+HTTP 403 Forbidden — CoinMarketCap /v1/cryptocurrency/trending/latest
+Retested 2026-12-06 ~08:20 WIB (approx 16h after DoraHacks registration): still 403.
+Exact API message: "Your API Key subscription plan doesn't support this endpoint."
+The key works for quotes/listings/global-metrics, so this is a per-endpoint plan restriction: the free Basic plan does not include trending, and the event Startup-tier upgrade had not attached to the existing key yet.
