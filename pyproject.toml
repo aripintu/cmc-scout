@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cmc-scout"
+version = "0.1.0"
+description = "CMC Scout — is this token move real, or just noise? MCP server + CLI on the CoinMarketCap API."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0,<2"]
+
+[project.scripts]
+cmc-scout = "cmc_scout.cli:main"
+cmc-scout-mcp = "cmc_scout.server:main"
+
+[tool.setuptools]
+packages = ["cmc_scout"]

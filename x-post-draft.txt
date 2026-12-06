@@ -1,0 +1,7 @@
+Built CMC Scout for the Build with CMC hackathon — MCP server + CLI that answers "is this token move real or just noise?" with live CoinMarketCap data.
+
+Live demo: https://github.com/aripintu/cmc-scout
+
+[BUIDL LINK — paste after submit]
+
+#BuildwithCMC
